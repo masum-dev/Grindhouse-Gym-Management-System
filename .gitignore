@@ -1,0 +1,39 @@
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore Docker volumes and data
+db_data/
+mysql-init/
+
+# Ignore log files
+*.log
+logs/
+error_log
+
+# Ignore PHP sessions and cache
+*.swp
+*.swo
+*.bak
+*.tmp
+*.cache
+*.session
+
+# Ignore Composer dependencies (if you later add composer)
+vendor/
+
+# Ignore Node dependencies (if frontend grows with npm)
+node_modules/
+
+# Ignore IDE/project configs
+.vscode/
+.idea/
+*.iml
+
+# Ignore build artifacts
+dist/
+build/
+
+# Ignore backup SQL dumps (only keep sample.sql)
+*.sql
+!sample.sql
